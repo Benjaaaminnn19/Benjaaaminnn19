@@ -2,7 +2,7 @@
   <img src="./banner.jpg" alt="Banner" width="100%">
 </p>
 
-<h1 align="center">Hi 👋🏻, I'm Benjamín</h1>
+<h1 align="center">Hi, I'm Benjamín</h1>
 
 <h3 align="center">Full Stack Developer</h3>
 
@@ -10,11 +10,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=50&lines=%3E+Full+Stack+Development;%3E+Scalable+Web+Architecture;%3E+Modern+User+Interfaces;%3E+Turning+Ideas+Into+Reality" alt="Typing SVG" />
 </p>
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <img align="right" src="./astro.png" width="280" alt="Astro Illustration"/>
 
-So here's the coffee ☕ I'm a full stack developer passionate about building web applications and bringing ideas into production, one commit at a time.
+I'm a full stack developer passionate about building web applications and bringing ideas into production, one commit at a time.
 
 I blend structured code, robust database architectures, and intuitive user experiences into real, actual, shipped products. I work end-to-end: from designing scalable architectures and REST APIs to crafting modern, reactive user interfaces.
 
@@ -24,7 +24,7 @@ Aggressively hands on, mildly caffeinated, permanently turning wild ideas into r
 
 <br clear="right"/>
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center">Connect</h2>
 
 <p align="center">
 <a href="https://github.com/Benjaaaminnn19"><img src="https://img.shields.io/badge/github-logo?style=for-the-badge&logo=github&logoColor=white&color=black" alt="github"></a>
@@ -33,7 +33,7 @@ Aggressively hands on, mildly caffeinated, permanently turning wild ideas into r
 <a href="mailto:152056902+Benjaaaminnn19@users.noreply.github.com"><img src="https://img.shields.io/badge/gmail-logo?style=for-the-badge&logo=gmail&logoColor=white&color=black" alt="email"></a>
 </p>
 
-<h2 align="center">💻 Tech Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
 <img width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode">
@@ -55,7 +55,7 @@ Aggressively hands on, mildly caffeinated, permanently turning wild ideas into r
 <img width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="bash">
 </p>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">GitHub Stats</h2>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Benjaaaminnn19&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -66,19 +66,19 @@ Aggressively hands on, mildly caffeinated, permanently turning wild ideas into r
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Benjaaaminnn19&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
-<h2 align="center">📈 Activity Graph</h2>
+<h2 align="center">Activity Graph</h2>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Benjaaaminnn19&theme=tokyo-night&hide_border=true" width="100%" alt="Activity Graph" />
 </p>
 
-<h2 align="center">⌘ Commit Activity</h2>
+<h2 align="center">Commit Activity</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Benjaaaminnn19/Benjaaaminnn19/output/pacman-contribution-graph-dark.svg" alt="Pac-Man Contribution Graph" />
 </p>
 
-<h2 align="center">⌘ Philosophy</h2>
+<h2 align="center">Philosophy</h2>
 
 <p align="center">
   <em>"El buen código siempre parece que fue escrito por alguien a quien realmente le importaba."</em>
